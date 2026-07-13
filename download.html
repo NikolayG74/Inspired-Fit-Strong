@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Download IFS Project ZIP</title>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 12px;
+      padding: 3rem;
+      max-width: 500px;
+      text-align: center;
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+    p  { color: #888; margin-bottom: 2rem; }
+    button {
+      background: #E8132A;
+      color: #fff;
+      border: none;
+      padding: 1rem 2.5rem;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: background 0.2s;
+    }
+    button:hover { background: #b50f22; }
+    .files-list {
+      text-align: left;
+      margin-bottom: 2rem;
+      background: #111;
+      border-radius: 8px;
+      padding: 1rem;
+    }
+    .files-list li {
+      list-style: none;
+      padding: 0.3rem 0;
+      font-size: 0.88rem;
+      color: #aaa;
+      border-bottom: 1px solid #222;
+    }
+    .files-list li:last-child { border-bottom: none; }
+    .files-list li span { color: #E8132A; margin-right: 0.5rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>📦 IFS Project ZIP</h1>
+    <p>Download the complete Inspired Fit Strong static website, ready for GitHub → Vercel deploy.</p>
+    <ul class="files-list">
+      <li><span>📄</span>index.html</li>
+      <li><span>🎨</span>styles.css</li>
+      <li><span>⚡</span>script.js</li>
+      <li><span>🚀</span>vercel.json</li>
+      <li><span>📖</span>README.md</li>
+      <li><span>🔧</span>.gitignore</li>
+    </ul>
+    <button onclick="generateZip()">⬇ Download ZIP</button>
+  </div>
+
+  <script>
+    async function generateZip() {
+      const btn = document.querySelector('button');
+      btn.textContent = 'Preparing ZIP...';
+      btn.disabled = true;
+
+      const zip = new JSZip();
+
+      // Fetch all project files
+      const files = [
+        { name: 'index.html',   url: 'index.html' },
+        { name: 'styles.css',   url: 'styles.css' },
+        { name: 'script.js',    url: 'script.js' },
+        { name: 'vercel.json',  url: 'vercel.json' },
+        { name: 'README.md',    url: 'README.md' },
+        { name: '.gitignore',   url: '.gitignore' },
+      ];
+
+      const folder = zip.folder('inspired-fit-strong');
+
+      for (const f of files) {
+        try {
+          const res  = await fetch(f.url);
+          const text = await res.text();
+          folder.file(f.name, text);
+        } catch (e) {
+          console.warn('Could not fetch', f.url, e);
+        }
+      }
+
+      const blob = await zip.generateAsync({ type: 'blob', compression: 'DEFLATE', compressionOptions: { level: 9 } });
+      const url  = URL.createObjectURL(blob);
+      const a    = document.createElement('a');
+      a.href     = url;
+      a.download = 'inspired-fit-strong.zip';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      btn.textContent = '✅ Downloaded!';
+      setTimeout(() => {
+        btn.textContent = '⬇ Download ZIP';
+        btn.disabled = false;
+      }, 3000);
+    }
+  </script>
+</body>
+</html>

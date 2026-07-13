@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Inspired Fit Strong – IFS Gym Sofia. Personal training, group classes, online coaching and nutrition programs by Ines Subashka."/>
+  <title>Inspired Fit Strong | IFS Gym Sofia</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-inspired">Inspired</span>
+        <span class="logo-fit">Fit</span>
+        <span class="logo-strong">Strong</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Join Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="https://images.pexels.com/photos/14524650/pexels-photo-14524650.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=1600" alt="Inspired Fit Strong Hero" class="hero-img" loading="eager"/>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tagline" data-animate="fade-up">Welcome to IFS</p>
+      <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+        Inspired.<br/>Fit.<br/><span class="accent">Strong.</span>
+      </h1>
+      <p class="hero-sub" data-animate="fade-up" data-delay="200">
+        Training is rehearsal for life itself. On just a few square meters in IFS, you can experience every sensation — triumph, will, and above all, <strong>power</strong>.
+      </p>
+      <div class="hero-btns" data-animate="fade-up" data-delay="300">
+        <a href="#services" class="btn btn-primary">Explore Services</a>
+        <a href="#contact" class="btn btn-outline">Book a Session</a>
+      </div>
+      <div class="hero-stats" data-animate="fade-up" data-delay="400">
+        <div class="stat"><span class="stat-num" data-count="10">0</span><span class="stat-plus">+</span><span class="stat-label">Years of Experience</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-count="500">0</span><span class="stat-plus">+</span><span class="stat-label">Clients Transformed</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-plus"></span><span class="stat-label">IFS Gym Locations</span></div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
+        <circle cx="15" cy="15" r="14" stroke="white" stroke-width="1.5"/>
+        <path d="M10 13l5 5 5-5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       MARQUEE STRIP
+  ═══════════════════════════════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>STRENGTH</span><span class="dot">✦</span>
+      <span>HEALTH</span><span class="dot">✦</span>
+      <span>CONFIDENCE</span><span class="dot">✦</span>
+      <span>PERFORMANCE</span><span class="dot">✦</span>
+      <span>NUTRITION</span><span class="dot">✦</span>
+      <span>FREEDOM</span><span class="dot">✦</span>
+      <span>COMMUNITY</span><span class="dot">✦</span>
+      <span>RESULTS</span><span class="dot">✦</span>
+      <!-- duplicate for seamless loop -->
+      <span>STRENGTH</span><span class="dot">✦</span>
+      <span>HEALTH</span><span class="dot">✦</span>
+      <span>CONFIDENCE</span><span class="dot">✦</span>
+      <span>PERFORMANCE</span><span class="dot">✦</span>
+      <span>NUTRITION</span><span class="dot">✦</span>
+      <span>FREEDOM</span><span class="dot">✦</span>
+      <span>COMMUNITY</span><span class="dot">✦</span>
+      <span>RESULTS</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images" data-animate="fade-right">
+          <div class="about-img-main">
+            <img src="https://images.pexels.com/photos/4944312/pexels-photo-4944312.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=500" alt="Ines Subashka – IFS Founder" loading="lazy"/>
+          </div>
+          <div class="about-img-secondary">
+            <img src="https://images.pexels.com/photos/6455906/pexels-photo-6455906.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=350&w=350" alt="IFS Personal Training" loading="lazy"/>
+            <div class="about-badge">
+              <span class="badge-num">10+</span>
+              <span class="badge-txt">Years of<br/>Excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content" data-animate="fade-left">
+          <div class="section-label">About IFS</div>
+          <h2 class="section-title">Meet <span class="accent">Ines Subashka</span></h2>
+          <p class="about-lead">Former professional basketball player turned fitness visionary — Ines Subashka founded Inspired Fit Strong to help people rediscover their potential.</p>
+          <p class="about-text">My name is Ines Subashka. I am a 'something-searcher person' and I have devoted my life to the mission to reveal myself, to improve, to collect the pieces of puzzle in my own nature, so that to give and to receive from life as much as possible.</p>
+          <p class="about-text">The most valuable resources we have are our time and health, and our Body is the instrument through which we use them. I dedicated my life to share the wisdom and experience to help people find their way — to restore their health, confidence and trust for life.</p>
+          <p class="about-text">Training is rehearsal for life itself. This is the place where on a few square meters in IFS you can experience every possible sensation — triumph, fall, disappointment, hope, will, weakness, and most of all <strong>power</strong>.</p>
+          <div class="about-highlights">
+            <div class="highlight">
+              <div class="highlight-icon">🏀</div>
+              <div>
+                <strong>Elite Athlete</strong>
+                <p>6-year professional basketball career, Bulgarian National Team, MVP awards</p>
+              </div>
+            </div>
+            <div class="highlight">
+              <div class="highlight-icon">💪</div>
+              <div>
+                <strong>Certified Coach</strong>
+                <p>Strength, conditioning & nutrition specialist with over a decade of coaching</p>
+              </div>
+            </div>
+            <div class="highlight">
+              <div class="highlight-icon">📝</div>
+              <div>
+                <strong>Author & Speaker</strong>
+                <p>Published author, blogger and international fitness speaker</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary mt-btn">Train with Ines</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SERVICES SECTION
+  ═══════════════════════════════════════ -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-label">What We Offer</div>
+        <h2 class="section-title">Our <span class="accent">Services</span></h2>
+        <p class="section-desc">At IFS every goal related to physical abilities, good health and an athletic figure is achievable. We offer a range of programs tailored to your individual needs.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card" data-animate="fade-up" data-delay="0">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🏋️</div>
+          </div>
+          <h3>Personal Training</h3>
+          <p>One-on-one sessions with a dedicated coach who takes into account your goals, physical abilities, and individual needs. Your coach is not just a trainer — they're a trusted friend.</p>
+          <ul class="service-list">
+            <li>Individual programming</li>
+            <li>Technique & form coaching</li>
+            <li>Progress monitoring</li>
+            <li>Flexible scheduling</li>
+          </ul>
+          <a href="#contact" class="service-link">Get Started →</a>
+        </div>
+
+        <div class="service-card featured" data-animate="fade-up" data-delay="100">
+          <div class="featured-badge">Most Popular</div>
+          <div class="service-icon-wrap">
+            <div class="service-icon">👥</div>
+          </div>
+          <h3>Group Training</h3>
+          <p>Small-group sessions limited to <strong>8 participants</strong> so every member gets personalized attention. Full-body conditioning using only compound movements.</p>
+          <ul class="service-list">
+            <li>Max 8 participants per class</li>
+            <li>Individual program within the group</li>
+            <li>Squats, lunges, pull-ups & more</li>
+            <li>Morning, afternoon & evening slots</li>
+          </ul>
+          <a href="#contact" class="service-link">Get Started →</a>
+        </div>
+
+        <div class="service-card" data-animate="fade-up" data-delay="200">
+          <div class="service-icon-wrap">
+            <div class="service-icon">💻</div>
+          </div>
+          <h3>Online Coaching</h3>
+          <p>Can't make it to the gym? Our online programs bring IFS training to wherever you are. Personal training programs designed by Ines and her team — delivered digitally.</p>
+          <ul class="service-list">
+            <li>Personalized training program</li>
+            <li>4 free email consultations</li>
+            <li>Video exercise library</li>
+            <li>Progress tracking table</li>
+          </ul>
+          <a href="#contact" class="service-link">Get Started →</a>
+        </div>
+
+        <div class="service-card" data-animate="fade-up" data-delay="300">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🥗</div>
+          </div>
+          <h3>Nutrition Programs</h3>
+          <p>Achieve your goals faster with a professionally designed eating regime. We believe nutrition is the foundation of every successful transformation.</p>
+          <ul class="service-list">
+            <li>Custom meal planning</li>
+            <li>Macro & calorie targets</li>
+            <li>Healthy recipe guides</li>
+            <li>Ongoing dietary support</li>
+          </ul>
+          <a href="#contact" class="service-link">Get Started →</a>
+        </div>
+
+        <div class="service-card" data-animate="fade-up" data-delay="400">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🧘</div>
+          </div>
+          <h3>Mobility & Recovery</h3>
+          <p>Injury prevention and recovery protocols integrated into every program. We help you move better, feel better and perform at your peak every session.</p>
+          <ul class="service-list">
+            <li>Functional movement screening</li>
+            <li>Mobility drills</li>
+            <li>Recovery strategies</li>
+            <li>Injury rehab support</li>
+          </ul>
+          <a href="#contact" class="service-link">Get Started →</a>
+        </div>
+
+        <div class="service-card" data-animate="fade-up" data-delay="500">
+          <div class="service-icon-wrap">
+            <div class="service-icon">📦</div>
+          </div>
+          <h3>IFS Store</h3>
+          <p>Shop the official IFS collection — resistance bands, training journals, books and branded apparel. Everything you need to fuel your fitness journey.</p>
+          <ul class="service-list">
+            <li>Resistance bands</li>
+            <li>Training journals</li>
+            <li>E-books & guides</li>
+            <li>IFS branded gear</li>
+          </ul>
+          <a href="https://store.inspiredfitstrong.com" target="_blank" class="service-link">Visit Store →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       WHY IFS SECTION
+  ═══════════════════════════════════════ -->
+  <section class="section why-section">
+    <div class="why-bg">
+      <img src="https://images.pexels.com/photos/3838937/pexels-photo-3838937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=1600" alt="IFS Gym" loading="lazy"/>
+      <div class="why-overlay"></div>
+    </div>
+    <div class="container why-content">
+      <div class="section-label white" data-animate="fade-up">Why Choose IFS</div>
+      <h2 class="section-title white" data-animate="fade-up" data-delay="100">Training That <span class="accent-light">Changes Lives</span></h2>
+      <div class="why-grid">
+        <div class="why-card" data-animate="fade-up" data-delay="0">
+          <div class="why-num">01</div>
+          <h3>Individual Approach</h3>
+          <p>Every trainee is unique. We craft programs based on your specific goals, physical abilities, and lifestyle — never a one-size-fits-all solution.</p>
+        </div>
+        <div class="why-card" data-animate="fade-up" data-delay="100">
+          <div class="why-num">02</div>
+          <h3>Compound Movements</h3>
+          <p>We focus on natural, multi-joint movements — squats, lunges, deadlifts, pull-ups — that build real-world strength and lasting athletic results.</p>
+        </div>
+        <div class="why-card" data-animate="fade-up" data-delay="200">
+          <div class="why-num">03</div>
+          <h3>Small Group Sizes</h3>
+          <p>Group sessions capped at 8 people guarantee quality coaching and a community atmosphere where everyone thrives together.</p>
+        </div>
+        <div class="why-card" data-animate="fade-up" data-delay="300">
+          <div class="why-num">04</div>
+          <h3>Holistic Wellness</h3>
+          <p>IFS addresses training, nutrition, mindset, and recovery — because lasting transformation happens when all pillars are aligned.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       GALLERY SECTION
+  ═══════════════════════════════════════ -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-label">IFS in Action</div>
+        <h2 class="section-title">Our <span class="accent">Gallery</span></h2>
+        <p class="section-desc">Real people, real results. A glimpse into the IFS training experience.</p>
+      </div>
+
+      <div class="gallery-filter" data-animate="fade-up" data-delay="100">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="training">Training</button>
+        <button class="filter-btn" data-filter="coaching">Coaching</button>
+        <button class="filter-btn" data-filter="gym">Gym</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-item" data-category="training" data-animate="zoom-in" data-delay="0">
+          <img src="https://images.pexels.com/photos/14524650/pexels-photo-14524650.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=500&w=500" alt="Weightlifting training at IFS" loading="lazy"/>
+          <div class="gallery-overlay"><span>Strength Training</span></div>
+        </div>
+        <div class="gallery-item tall" data-category="coaching" data-animate="zoom-in" data-delay="50">
+          <img src="https://images.pexels.com/photos/4944312/pexels-photo-4944312.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=500" alt="Personal coaching at IFS" loading="lazy"/>
+          <div class="gallery-overlay"><span>Personal Coaching</span></div>
+        </div>
+        <div class="gallery-item" data-category="training" data-animate="zoom-in" data-delay="100">
+          <img src="https://images.pexels.com/photos/2294400/pexels-photo-2294400.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=500&w=500" alt="CrossFit training" loading="lazy"/>
+          <div class="gallery-overlay"><span>Conditioning</span></div>
+        </div>
+        <div class="gallery-item" data-category="gym" data-animate="zoom-in" data-delay="150">
+          <img src="https://images.pexels.com/photos/3838937/pexels-photo-3838937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=500&w=500" alt="IFS Gym interior" loading="lazy"/>
+          <div class="gallery-overlay"><span>IFS Gym</span></div>
+        </div>
+        <div class="gallery-item wide" data-category="coaching" data-animate="zoom-in" data-delay="200">
+          <img src="https://images.pexels.com/photos/6455906/pexels-photo-6455906.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=500&w=900" alt="Coach instructing client" loading="lazy"/>
+          <div class="gallery-overlay"><span>Expert Coaching</span></div>
+        </div>
+        <div class="gallery-item" data-category="training" data-animate="zoom-in" data-delay="250">
+          <img src="https://images.pexels.com/photos/4854257/pexels-photo-4854257.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=500&w=500" alt="Dumbbell training" loading="lazy"/>
+          <div class="gallery-overlay"><span>Strength & Power</span></div>
+        </div>
+        <div class="gallery-item" data-category="coaching" data-animate="zoom-in" data-delay="300">
+          <img src="https://images.pexels.com/photos/6392833/pexels-photo-6392833.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=500&w=500" alt="Training session" loading="lazy"/>
+          <div class="gallery-overlay"><span>One-on-One</span></div>
+        </div>
+        <div class="gallery-item" data-category="gym" data-animate="zoom-in" data-delay="350">
+          <img src="https://images.pexels.com/photos/12890887/pexels-photo-12890887.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=500&w=500" alt="Gym workout" loading="lazy"/>
+          <div class="gallery-overlay"><span>Motivation</span></div>
+        </div>
+        <div class="gallery-item" data-category="training" data-animate="zoom-in" data-delay="400">
+          <img src="https://images.pexels.com/photos/38453215/pexels-photo-38453215.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=500&w=500" alt="Strong workout" loading="lazy"/>
+          <div class="gallery-overlay"><span>Strong & Fit</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════ -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-label">Client Stories</div>
+        <h2 class="section-title">What Our <span class="accent">Clients Say</span></h2>
+      </div>
+      <div class="testimonials-slider" id="testimonials-slider">
+        <div class="testimonials-track" id="testimonials-track">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"Training at IFS completely changed my perspective on fitness. Ines and her team taught me that the gym is not about aesthetics — it's about feeling strong and free. After 3 months I'm moving better than I ever have."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">M</div>
+              <div><strong>Maria K.</strong><span>IFS Strelbishte Member</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"The small group classes are incredible. You get all the benefits of personal training but with the energy of a group. My coach knows exactly what I need and pushes me in the best possible way. Best investment I ever made."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">G</div>
+              <div><strong>Georgi T.</strong><span>IFS East Member</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"I signed up for the online coaching program from Ines and it's been a game changer. The videos, the personalized plan, the email support — everything is professional and thoughtful. I've lost 12kg and gained so much confidence."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">S</div>
+              <div><strong>Sofia D.</strong><span>Online Coaching Client</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"Ines understands the body and the mind. Her approach is holistic — she doesn't just give you workouts, she teaches you how to move, how to eat, and how to think about your health. IFS is not a gym, it's a lifestyle."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">P</div>
+              <div><strong>Petar A.</strong><span>IFS Strelbishte Member</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-controls">
+        <button class="t-btn" id="t-prev" aria-label="Previous">&#8592;</button>
+        <div class="t-dots" id="t-dots"></div>
+        <button class="t-btn" id="t-next" aria-label="Next">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       LOCATIONS SECTION
+  ═══════════════════════════════════════ -->
+  <section class="section locations-section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-label">Find Us</div>
+        <h2 class="section-title">Our <span class="accent">Locations</span></h2>
+        <p class="section-desc">Two IFS gym locations in Sofia, Bulgaria — find the one that suits you best.</p>
+      </div>
+      <div class="locations-grid">
+        <div class="location-card" data-animate="fade-up" data-delay="0">
+          <div class="location-icon">📍</div>
+          <h3>IFS Gym Strelbishte</h3>
+          <p class="location-address">36 Mila Rodina Str,<br/>Sofia, Strelbishte</p>
+          <div class="location-details">
+            <div class="location-detail"><span>📞</span><a href="tel:+359885386144">+359 885 386 144</a></div>
+            <div class="location-detail"><span>✉️</span><a href="mailto:gym@inspiredfitstrong.com">gym@inspiredfitstrong.com</a></div>
+            <div class="location-detail"><span>🕐</span><span>Mon–Fri: 07:00 – 21:00</span></div>
+            <div class="location-detail"><span>🕐</span><span>Sat–Sun: 09:00 – 18:00</span></div>
+          </div>
+          <a href="https://maps.google.com/?q=Sofia+Strelbishte+36+Mila+Rodina" target="_blank" class="btn btn-outline-dark">View on Map</a>
+        </div>
+        <div class="location-card" data-animate="fade-up" data-delay="150">
+          <div class="location-icon">📍</div>
+          <h3>IFS Gym East (Iztok)</h3>
+          <p class="location-address">25 Nezabravka Str,<br/>Sofia, Iztok (near Borisova Garden)</p>
+          <div class="location-details">
+            <div class="location-detail"><span>📞</span><a href="tel:+359885386144">+359 885 386 144</a></div>
+            <div class="location-detail"><span>✉️</span><a href="mailto:gym@inspiredfitstrong.com">gym@inspiredfitstrong.com</a></div>
+            <div class="location-detail"><span>🕐</span><span>Mon–Fri: 07:00 – 21:00</span></div>
+            <div class="location-detail"><span>🕐</span><span>Sat–Sun: 09:00 – 18:00</span></div>
+          </div>
+          <a href="https://maps.google.com/?q=Sofia+Iztok+25+Nezabravka" target="_blank" class="btn btn-outline-dark">View on Map</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT SECTION
+  ═══════════════════════════════════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info" data-animate="fade-right">
+          <div class="section-label">Get In Touch</div>
+          <h2 class="section-title">Start Your <span class="accent">Journey</span></h2>
+          <p>Ready to transform your body and life? Write to us — tell us about your goals and we'll match you with the perfect coach and program.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+359885386144">+359 885 386 144</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:gym@inspiredfitstrong.com">gym@inspiredfitstrong.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <strong>Personal</strong>
+                <a href="mailto:ifs@inspiredfitstrong.com">ifs@inspiredfitstrong.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Locations</strong>
+                <span>2 gyms in Sofia, Bulgaria</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-social">
+            <a href="https://www.facebook.com/InesSubashkaInspiredFitStrong" target="_blank" class="social-btn facebook" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              Facebook
+            </a>
+            <a href="https://www.instagram.com/ines_subashka/" target="_blank" class="social-btn instagram" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              Instagram
+            </a>
+            <a href="https://store.inspiredfitstrong.com" target="_blank" class="social-btn store" aria-label="IFS Store">
+              🛒 IFS Store
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap" data-animate="fade-left">
+          <form class="contact-form" id="contact-form" novalidate>
+            <h3>Send Us a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required/>
+                <span class="form-error" id="name-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required/>
+                <span class="form-error" id="email-error"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="+359 ..."/>
+            </div>
+            <div class="form-group">
+              <label for="service">Interested In</label>
+              <select id="service" name="service">
+                <option value="">Select a service...</option>
+                <option value="personal">Personal Training</option>
+                <option value="group">Group Training</option>
+                <option value="online">Online Coaching</option>
+                <option value="nutrition">Nutrition Program</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your goals..." required></textarea>
+              <span class="form-error" id="message-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span id="btn-text">Send Message</span>
+              <span id="btn-loader" class="hidden">Sending...</span>
+            </button>
+            <div class="form-success hidden" id="form-success">
+              ✅ Thank you! We'll be in touch within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-inspired">Inspired</span>
+            <span class="logo-fit">Fit</span>
+            <span class="logo-strong">Strong</span>
+          </div>
+          <p>IFS is more than a gym — it's a community dedicated to bringing back your health, confidence, and freedom to be who you are.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/InesSubashkaInspiredFitStrong" target="_blank" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/ines_subashka/" target="_blank" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Ines</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Personal Training</a></li>
+            <li><a href="#services">Group Classes</a></li>
+            <li><a href="#services">Online Coaching</a></li>
+            <li><a href="#services">Nutrition Plans</a></li>
+            <li><a href="https://store.inspiredfitstrong.com" target="_blank">IFS Store</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.93v2z"/></svg>
+              <a href="tel:+359885386144">+359 885 386 144</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:gym@inspiredfitstrong.com">gym@inspiredfitstrong.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Sofia, Bulgaria</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="year"></span> Inspired Fit Strong. All rights reserved.</p>
+        <p>Designed with ❤️ for health & strength</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
